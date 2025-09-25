@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script src=""></script>
+  </head>
+  <body>
+    <div class="backdrop" id="backdrop"></div>
+    <div class="cartContainer" id="cartContainer">
+      <div class="x" onclick="cart()">X</div>
+      <div class="hidden" id="hidden">x</div>
+    </div>
+    <div class="navBar" id="navBar">
+      <div class="LeftBarMoblie" id="menuNav" onclick=" xuatHien() ">Menu</div>
+      <div class="leftBar">
+        <a class="navButton">try now</a>
+        <a class="navButton">our science</a>
+      </div>
+      <div class="midBar">
+        <a class="navImg" href="">
+          <img
+            id="imgHeader1"
+            src="./StockWebsite/Screenshot 2025-07-23 at 08.51.30.png"
+            alt=""
+          />
+          <img id="imgHeader2" src="./StockWebsite/2.png" alt="" />
+        </a>
+      </div>
+      <div class="rightBar">
+        <a class="navButton" id="account">account</a>
+        <a class="navButton" onclick="cart()">cart</a>
+      </div>
+      <div class="RightBarMobile">Cart(0)</div>
+    </div>
+
+    <div class="miniBar" id="miniBar">
+      <div class="miniBarText">Try Now</div>
+      <div class="miniBarText">Try Now</div>
+      <div class="miniBarText">Try Now</div>
+    </div>
+
+    <div class="bg">
+      <div class="introContainer" id="introContainer">
+        <div class="introTitle" id="introTitle">
+          The Easy Breakfast <br />
+          for Gut Health
+        </div>
+        <div class="introButton" onclick="an()">Get Started </div>
+      </div>
+      <div class="introContianer1">
+        <img src="./StockWebsite/leaf-1.png" alt="" class="leaf1" id="leaf1" />
+        <img
+          src="./StockWebsite/leaf-1-back.avif"
+          alt=""
+          class="leaf2 leaf2-back"
+          id="leaf2-back"
+        />
+        <img
+          src="./StockWebsite/leaf-1-front.avif"
+          alt=""
+          class="leaf2"
+          id="leaf2"
+        />
+        <div class="intro" id="intro">
+          <div class="overlay" id="overlay"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="greenContainer">
+      <div class="qoute">
+        The fiber-rich <span class="emoji">🌿</span> protein- <br />
+        fortified <span class="emoji">🍃</span> prebiotic <br />
+        oatmeal that supports <span class="emoji">🍲</span> <br />
+        digestion, regularity, and <br />
+        gut health <span class="emoji">🌸</span>
+      </div>
+      <div class="introButton" onclick="an()">Get Started</div>
+    </div>
+
+    <div class="page3">
+      <div class="smallStitle">QUITE NICE CAN</div>
+
+      <div class="box box1">
+        <div class="textInBox">Support Your Microbiome</div>
+        <div class="buttonHoler">
+          <div class="introButton2">→</div>
+        </div>
+      </div>
+
+      <div class="box box2">
+        <div class="textInBox">Improve Digestive Regularity</div>
+        <div class="buttonHoler">
+          <div class="introButton2">→</div>
+        </div>
+      </div>
+
+      <div class="box box3">
+        <div class="textInBox">Reduce Cravings Naturally</div>
+        <div class="buttonHoler">
+          <div class="introButton2">→</div>
+        </div>
+      </div>
+
+      <div class="introButton mg10" onclick="an()">Get Started</div>
+    </div>
+
+    <div class="conatiner-t3">
+      <div class="left-t3">
+        <video
+          src="./StockWebsite//video.mp4"
+          class="video"
+          autoplay
+          muted
+          loop
+        ></video>
+      </div>
+      <div class="right-t3">
+        <div>
+          <div class="title-t3">The fiber of our being</div>
+          <div>
+            Resistant starch fiber is a naturally-occurring prebiotic that’s
+            been part of the human diet for over 10,000 years.
+          </div>
+          <div>Our Science</div>
+        </div>
+        <img src="./StockWebsite/ok.png" alt="" />
+      </div>
+    </div>
+
+    <div class="container-t4">
+      <div class="title-t4">
+        🌸<br />
+        Meet The Flavors
+      </div>
+
+      <div class="box-container-t4">
+        <div class="box-t4">
+          <div class="box-img">
+            <img
+              src="./StockWebsite/pdp-sachet-cinnamon_2x_e767c00d-c634-4096-956e-0475bd84fd87.webp"
+              alt=""
+              class="img1-t4"
+            />
+            <img
+              src="./StockWebsite/quitenice-cinnamon-hover.webp"
+              alt=""
+              class="img2-t4"
+            />
+          </div>
+          <div class="subTitle-t4">Cinnamon & Sugar</div>
+        </div>
+
+        <div class="box-t4">
+          <div class="box-img">
+            <img
+              src="./StockWebsite/pdp-sachet-cacao_2x_2x_2x_c3c7e3ff-b06a-45f1-bdd5-ff4bf163ba76.webp"
+              alt=""
+              class="img1-t4"
+            />
+            <img
+              src="./StockWebsite/quitenice-cacao-hover.webp"
+              alt=""
+              class="img2-t4"
+            />
+          </div>
+          <div class="subTitle-t4">Cinnamon & Sugar</div>
+        </div>
+
+        <div class="box-t4">
+          <div class="box-img">
+            <img
+              src="./StockWebsite/pdp-sachet-matcha_2x_2x_437519b2-987d-4ceb-b9cf-72632c6c33db.webp"
+              alt=""
+              class="img1-t4"
+            />
+            <img
+              src="./StockWebsite/quitenice-matcha-hover.webp"
+              alt=""
+              class="img2-t4"
+            />
+          </div>
+          <div class="subTitle-t4">Cinnamon & Sugar</div>
+        </div>
+
+        <div class="box-t4">
+          <div class="box-img">
+            <img
+              src="./StockWebsite/pdp-sachet-turmeric_2x_2x_0af16431-8c96-48bb-9d5c-f4ec28db7f17.webp"
+              alt=""
+              class="img1-t4"
+            />
+            <img
+              src="./StockWebsite/quitenice-turmeric-hover.webp"
+              alt=""
+              class="img2-t4"
+            />
+          </div>
+          <div class="subTitle-t4">Cinnamon & Sugar</div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function xuatHien() {
+        let a = document.getElementById("navBar");
+        let b = document.getElementById("menuNav");
+        let c = document.getElementById("miniBar");
+        let d = document.getElementById("imgHeader2");
+        let e = document.getElementById("imgHeader1");
+
+        if (b.textContent == "Menu") {
+          b.innerHTML = "Close";
+          a.style.backgroundColor = "#2d402d";
+          a.style.color = "#AAD194";
+          c.style.left = "0%";
+          d.style.display = "inline-block";
+          e.style.display = "none";
+        } else {
+          b.innerHTML = "Menu";
+          a.style.backgroundColor = "#fffaef";
+          a.style.color = "#2d402d";
+          c.style.left = "130%";
+          d.style.display = "none";
+          e.style.display = "inline-block";
+        }
+      }
+
+      function cart() {
+        if (document.getElementById("hidden").textContent == "x") {
+          document.getElementById("backdrop").style.zIndex = "11";
+          document.getElementById("cartContainer").style.right = "30px";
+          document.getElementById("hidden").innerHTML = "v";
+        } else {
+          document.getElementById("backdrop").style.zIndex = "-1";
+          document.getElementById("cartContainer").style.right = "-310px";
+          document.getElementById("hidden").innerHTML = "x";
+        }
+      }
+
+
+      window.onscroll = function () {
+        let x = window.scrollY / 20 ;
+        if (x > 20 ) {
+          x = 20
+        }
+        console.log(x);
+        
+        document.getElementById("intro").style.width = 80 + x + "vw"
+        document.getElementById("intro").style.borderTopLeftRadius = 200 - x * 10 + "px"
+        document.getElementById("intro").style.borderTopRightRadius = 200 - x * 10 + "px"
+        document.getElementById("introContainer").style.transform = "translateY(" + x * 30 + "px)"
+
+
+        if (x > 0) {
+          document.getElementById("leaf1").style.opacity = 0
+          document.getElementById("leaf2").style.opacity = 0
+          document.getElementById("leaf2-back").style.opacity = 0
+        }
+        else {
+          document.getElementById("leaf1").style.opacity = 1
+          document.getElementById("leaf2").style.opacity = 1
+          document.getElementById("leaf2-back").style.opacity = 1
+        }
+
+        document.getElementById("overlay").style.opacity = x / 20 
+
+
+        r1 = 26
+        g1 = 89
+        b1 = 8
+
+        r2 = 256
+        g2 = 250
+        b2 = 239
+
+        long = x / 20 
+
+        r = Math.floor(r1 + long * (r2 - r1))
+        g = Math.floor(g1 + long * (g2 - g1))
+        b = Math.floor(b1 + long * (b2 - b1))
+
+        document.getElementById("introTitle").style.color = `rgb(${r} , ${g} , ${b})`
+
+      }
+
+        
+        function an() {
+          window.location.href = "long.html"
+          
+        }
+    </script>
+  </body>
+</html>
